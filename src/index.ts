@@ -22,11 +22,11 @@ wss.on("connection", (socket: CustomWeb) => {
       if (room == null) {
         room = randomUUID();
         socket.roomId = room;
-        socket.send("you are connected with roomId :" + room);
+        socket.send("you are connected with roomId : " + room);
       } else {
         room = ParsedData.payload.roomId;
         socket.roomId = room;
-        socket.send("you are connected with roomId :" + room);
+        socket.send("you are connected with roomId : " + room);
       }
     } else if (ParsedData.type === "sendMessage") {
       wss.clients.forEach((s: CustomWeb) => {
