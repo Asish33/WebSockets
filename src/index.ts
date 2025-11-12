@@ -12,7 +12,7 @@ let count = 0;
 
 wss.on("connection", (socket: CustomWeb) => {
   count++;
-  console.log("users connected " + count);
+  console.log("users connected" + count);
 
   socket.on("message", (data) => {
     const ParsedData = JSON.parse(data.toString());
